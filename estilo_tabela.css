@@ -1,0 +1,63 @@
+@charset "UTF-8";
+
+@import url('https:// fontes.googleapis.com/css2!family=josefin+Sans:ital,wght@0,400;0,700;1,300&display=swap');
+
+    @font-face {
+        font-family: logo;
+        src: url(fonts/bubblegum-sans-regular.otf) format('opentype');
+        font-weight: normal;
+}
+
+/*Configuraçãoglobal tira toda as margin, paddin e border de todos os elementos margin,
+        é o espaço externo ao redor de um elemento, ele define a distância entre o elemento e
+        os outros elementos ao seu redor.
+        Por exemplo: margin:200x; o elemento terá 200x de espaço fora de sua borda. Margins
+        não recebem cor de fundo e podem ser usadas para centralizar elementos.
+        Padding, é o espaço interno entr o conteúdo do elemento e a sua borda, Ele cria um
+        afastamento dentro do elemento, empurrando o conteúdo para longe da borda. Por exemplo,
+        padding: 200x, adiciona 200px de espço interno.
+        Pode aplicar cor de fundo. border é a linha que envolve o conteudo, pode ter diferentes larguras, estilos e cores. 
+        border faz parte do tamanho total do elemento, somando-se ao wdtht e height */
+
+*{   
+    margin: 0;
+    padding: 0;
+    border: 0;
+}        
+
+/* VARIAVEL EM CSS - escolher as cores que serão trabalhados no projeto 
+#c5ebd6 #821ad #3ddc84 #2fa866 #1a5c37 #063d1e
+
+Todas as vareaveis no CSS tem que começar com -- e depois seguido do nome da variavel */
+
+
+    :root{
+        --cor1:#c5ebd6;
+        --cor2:#83e1ad;
+        --cor3:#3ddc84;
+        --cor4:#2fa866;
+        --cor5:#1a5c37;
+        --cor6:#063d1e;
+
+        --fonte-padrao:arial, verdana, sans-serif; /*Familia de fontes que eu escolhi*/
+        --fonte-texto: 'josefin Sans' , 'sans-serif'; /*fonte do google*/
+        --fonte-titulo: 'logo' , 'cursiva';
+
+        --fontsize-texto: 1.2em;
+        --fontsize-titulo: 3em;
+
+        --margem-sup-inf: 30px; /*margem para titulos */
+
+    }
+
+    body{
+        background: var(--cor1); /* para aparecer a cor utileze CTRL + espaço */
+
+    }
+
+    #interface{
+        background: #fff;
+        max-width: 1200px;
+        margin: 0px auto;
+        
+    }

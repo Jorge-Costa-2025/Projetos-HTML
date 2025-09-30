@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+
+<html lang="pt-br">
+<meta name="viewport" content="width=device-width, initial-scale=1">   
+<head>
+    <title>Formulario</title>
+
+</head>
+<body>
+    <h1>Formularios</h1>
+    <form>
+        nome <input type="text" name="nome" id="txtnome" required autofocus>
+        sobrenome <input type="text" nome="sobrenome" id="txtsobrenome">
+        <hr/>
+        <h2> Genero de Filmes</h2>
+        Selecione um ou varios generos de Filmes<br>
+        <input type="checkbox" name="Generofilme" value="1">Ação
+        <input type="checkbox" name="Generofilme" value="2">Ficção Científica 
+        <input type="checkbox" name="Generofilme" value="3">Comedia
+        <input type="checkbox" name="Generofilme" value="4">suspense
+        <input type="checkbox" name="Generofilme" value="5">Aventura
+        <input type="checkbox" name="Generofilme" value="6">Terror   
+        <input type="checkbox" name="Generofilme" value="7">Romance
+        <input type="checkbox" name="Generofilme" value="8">Animação
+        <hr/><br/>
+
+        Selecione a sua Região <br>
+        <input type="radio" name="Região" value="sul">Sul
+        <input type="radio" name="Região" value="sudeste">sudeste
+        <input type="radio" name="Região" value="norte">norte
+        <input type="radio" name="Região" value="nordeste">nordeste
+        <input type="radio" name="Região" value="centroeste">centroeste
+        <hr/>
+
+        Entre com sua sua Senha<br>
+        Senha: <input type="password" name="senha"><br/><br/>
+        Confirme sua senha: <input type="password" name="cofirmação">
+
+        <!--Password é o atributo para criar campos de entrada de senhas, protegendo a senha pelo caracter padrão "*"-->
+
+        <hr/>
+
+        Informe sua data de nascimento:
+        <input type="date" name="nascimento"
+                min="1950-01-01" max="2030-12-31">
+
+        <hr/>
+        
+        Informe seu e-mail:
+        <input type="email" required multiple>
+        <!--O atributo Email, permite a verificação do formato digitado realmente é um e-mail valido, o uso do required multiple, permite digitar mais de um 
+        endereço de e-mail valido, separado por virgula -->
+        <hr/>
+
+        Escolha o ano de nascimento:
+        <input type="number" name=" anonascimento" required min="1950" max="2025" step="1">
+        <hr/>
+
+        Selecione o horario da sua viagem:<br>
+        <input type="time" name="horario_viagem" required>
+        <hr/>
+
+        Complete sus dados <br/>
+        <b>Data da viagem</b>
+        <input type="data" name="dtviagem" placeholder="dd/mm/aaaa"/><br/>
+        <b>Telefone<b\>
+        <input type="telefone" name="telefone" placeholder="(ddd) ######-####"/><br/>
+        <b>CPF</b>
+        <input type="number" required/>
+       
+        <hr/>
+        
+        Selecione o Estado:
+        <!--Criando uma lista suspensa-->
+
+        <Select name="estado">
+            <option value="SP">São Paulo</option>
+            <option value="RJ">Rio De Janeiro</option>
+            <option value="MG">Minas Gerais</option>
+            <option value="ES">Esprito Santo</option>
+
+       </Select>
+       <h3>Deixe sua mensagem</h3>
+       <textarea rows="5" cols="30"></textarea>
+       <input type="submit" value="Enviar"/>
+    
+    
+    
+
+        
+
+    </form>    
+</body>

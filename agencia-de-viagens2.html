@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Agência de Viagens</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background-color: #f0f8ff;
+            background-image: url(transporte2.png) ;
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-position: center;
+        }
+        .linha-campos {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-bottom: 15px;
+}
+        .section-flex {
+    display: flex;
+    gap: 40px;
+    align-items: flex-start;
+    margin-bottom: 40px;
+    background-color: rgb(255, 255, 255); /* fundo branco semitransparente para melhor leitura */
+    background-image: url(transporte2.png);
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.section-flex img {
+    width: 50%;
+    height: auto;
+    border-radius: 8px;
+}
+
+.section-flex .texto {
+    flex: 1;
+}
+
+.campo {
+    flex: 1;
+    min-width: 200px;
+}
+
+        h1 {
+            color: #4682b4;
+            text-align: center;
+        }
+        h3 {
+            color: #2e8b57;
+        }
+        p {
+            text-align: justify;
+        }
+        img {
+            display: block;
+            margin: 10px auto;
+            border-radius: 8px;
+        }
+        form {
+            background-color: #ffffff;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        input, select, textarea {
+            width: 100%;
+            padding: 8px;
+           ;
+            margin-bottom: 15px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+        input[type="submit"] {
+            background-color: #2e8b57;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+        input[type="submit"]:hover {
+            background-color: #246b45;
+        }
+        section {
+            margin-bottom: 40px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Tech Turismo</h1>
+    <hr/>
+    <h3>Selecione os melhores destinos para o litoral de São Paulo: Ubatuba, Caraguatatuba, São Sebastião e Ilhabela.</h3>
+    <hr/>
+
+    <section class="section-flex">
+    <img src = "ubatuba.jpg" alt = "Agencia de viagem" width="300" height="200">
+    <div class="texto">
+        <h3>Ubatuba</h3>
+        <p>
+            Ubatuba: Um Paraíso Natural no Litoral Norte de São Paulo
+
+            Localizada entre a serra e o mar, Ubatuba é um dos destinos mais encantadores do litoral paulista. Com mais de 100 praias distribuídas ao longo de sua costa, a cidade oferece opções para todos os gostos — desde praias tranquilas e familiares, como a Praia do Félix e a Praia da Enseada, até pontos ideais para a prática de surfe, como Itamambuca e Vermelha do Norte.
+
+            Além das praias, Ubatuba é rica em natureza preservada, abrigando parte do Parque Estadual da Serra do Mar, com trilhas ecológicas, cachoeiras e uma biodiversidade impressionante. O turismo ecológico é um dos destaques da região, atraindo visitantes que buscam contato direto com a Mata Atlântica.
+
+            A cidade também oferece atrações culturais, como o Projeto TAMAR, dedicado à preservação das tartarugas marinhas, e o centro histórico, com construções coloniais e uma atmosfera acolhedora. Com excelente infraestrutura turística, gastronomia variada e clima tropical, Ubatuba é o destino ideal para quem busca descanso, aventura e conexão com a natureza.
+        </p>
+    </div>
+</section>
+
+
+    <section class="section-flex">
+    <img src="caragua.jpg" alt="Agencia de viagem" width="400" height="300">
+    <div class="texto">    
+        <h3>Caraguatatuba</h3>
+        <p>Caraguatatuba: Beleza, Cultura e Lazer no Litoral Norte Paulista
+
+Caraguatatuba, conhecida carinhosamente como Caraguá, é uma cidade vibrante do litoral norte de São Paulo que combina belas paisagens naturais com excelente infraestrutura turística. Com mais de 40 km de litoral, oferece praias para todos os estilos — desde as mais tranquilas, como a Praia da Cocanha e a Praia do Massaguaçu, até as mais agitadas, ideais para esportes náuticos, como a Praia Martim de Sá.
+
+Além das praias, Caraguá se destaca pela sua vida cultural e opções de lazer. O centro da cidade é movimentado, com bares, restaurantes, feiras de artesanato e eventos ao ar livre. O Parque Estadual da Serra do Mar também está presente na região, oferecendo trilhas ecológicas e contato direto com a Mata Atlântica.
+
+A cidade é ideal para famílias, casais e aventureiros que buscam descanso, diversão e natureza. Com fácil acesso pela Rodovia dos Tamoios, Caraguatatuba é uma excelente porta de entrada para explorar o litoral norte paulista.</p>    
+      
+    </div>
+    <hr/>
+    </section>
+
+    <section class="section-flex">
+        <img src="saosebatiao.jpg" alt="Praia de São Sebastião" width="400" height="300">
+        <div class="texto">
+        <h3>São Sebastião</h3>
+        <p>São Sebastião: Encanto e Tradição no Litoral Norte Paulista. São Sebastião é uma cidade litorânea que encanta pela combinação entre natureza exuberante, cultura caiçara e praias paradisíacas. Além das praias, São Sebastião preserva um centro histórico com casarões coloniais, igrejas centenárias e ruas de pedra que contam a história da cidade. A gastronomia local é rica em frutos do mar e pratos típicos da cultura caiçara.</p>
+        </div>
+        <hr/>
+    </section>  
+    
+    <section class="section-flex">
+        <img src="ilhabela.jpg" alt="Praia de Ilhabela" width="400" height="300">
+        <div class="texto">
+        <h3>Ilhabela</h3>
+        <p> Ilhabela: Natureza, Aventura e Charme no Litoral Paulista
+
+Ilhabela é um dos destinos mais deslumbrantes do litoral norte de São Paulo, conhecida por suas praias paradisíacas, cachoeiras exuberantes e atmosfera acolhedora. Localizada em uma ilha acessível por balsa a partir de São Sebastião, Ilhabela encanta visitantes com sua combinação única de natureza preservada e charme rústico.
+
+Com mais de 40 praias, como Praia do Curral, Praia do Bonete e Praia da Feiticeira, o local é ideal tanto para quem busca tranquilidade quanto para os amantes de esportes náuticos e trilhas ecológicas. A ilha também abriga o Parque Estadual de Ilhabela, uma área de proteção ambiental com trilhas que levam a mirantes e cachoeiras impressionantes.
+
+Além das belezas naturais, o centro histórico da cidade oferece opções de gastronomia, artesanato e cultura caiçara, tornando Ilhabela um destino completo para quem busca lazer, aventura e contato com a natureza.
+    </p>
+    </div>
+    </section>
+    
+
+
+        
+        <fieldset>
+        <legend>Destino:</legend>   
+        <label for="destino"></label>
+        <select name="destino" id="destino">
+            <option value="Caraguatatuba">Caraguatatuba</option>
+            <option value="Ubatuba">Ubatuba</option>
+            <option value="São Sebastião">São Sebastião</option>
+            <option value="Ilhabela">Ilhabela</option>
+        </select>
+
+        <label for="dtida">Data de partida:</label>
+        <input type="date" name="dtida" id="dtida">
+
+        <label for="dtvolta">Data da volta:</label>
+        <input type="date" name="dtvolta" id="dtvolta">
+
+        <label for="horario">Horário de partida:</label>
+        <select name="horario" id="horario">
+            <option value="06:00">06:00</option>
+            <option value="08:00">08:00</option>
+            <option value="10:00">10:00</option>
+            <option value="12:00">12:00</option>
+            <option value="14:00">14:00</option>
+            <option value="16:00">16:00</option>
+            <option value="18:00">18:00</option>
+        </select>
+
+        <label for="horario_retorno">Horário de retorno:</label>
+        <select name="horario_retorno" id="horario_retorno">
+            <option value="06:00">06:00</option>
+            <option value="08:00">08:00</option>
+            <option value="10:00">10:00</option>
+            <option value="12:00">12:00</option>
+            <option value="14:00">14:00</option>
+            <option value="16:00">16:00</option>
+            <option value="18:00">18:00</option>
+        </fieldset>
+        </select>
+
+        <fieldset>
+    <legend>Registro do passageiro</legend>
+
+    <label for="quantidade">Quantidade de passageiros:</label>
+    <input type="number" name="quantidade" id="quantidade" min="1" max="10" placeholder="1" required>
+
+    <div class="linha-campos">
+        <div class="campo">
+            <label for="nome">Nome do passageiro:</label>
+            <input type="text" name="nome" id="nome" placeholder="Digite seu nome">
+        </div>
+        <div class="campo">
+            <label for="cpf">CPF:</label>
+            <input type="text" name="cpf" id="cpf" placeholder="000.000.000-00" maxlength="14" pattern="\d{3}\.\d{3}\.\d{3}-\d{2}" title="Formato: 000.000.000-00">
+        </div>
+    </div>
+
+    <div class="linha-campos">
+        <div class="campo">
+            <label for="nascimento">Data de nascimento:</label>
+            <input type="date" name="nascimento" id="nascimento" min="1950-01-01" max="2030-12-31">
+        </div>
+        <div class="campo">
+            <label for="telefone">Telefone:</label>
+            <input type="tel" name="telefone" id="telefone" placeholder="(99) 99999-9999" pattern="\(\d{2}\) \d{5}-\d{4}" title="Formato: (99) 99999-9999">
+        </div>
+    </div>
+
+    <label for="email">E-mail:</label>
+    <input type="email" name="email" id="email" placeholder="Digite seu e-mail">
+        </fieldset>
+
+
+        <h3>Acomodações</h3>
+        <label for="acomodacoes">Tipo de acomodação:</label>
+        <select name="acomodacoes" id="acomodacoes" required>
+            <option value="">Selecione</option>
+            <option value="individual">Individual</option>
+            <option value="dupla">Dupla</option>
+            <option value="tripla">Tripla</option>
+            <option value="quadrupla">Quádrupla</option>
+        </select>
+
+        <label for="qtd_acomodacoes">Quantidade de acomodações:</label>
+        <input type="number" name="qtd_acomodacoes" id="qtd_acomodacoes" min="1" max="10" placeholder="1" required>
+
+        <label for="observacoes">Observações e solicitações:</label>
+        <textarea name="observacoes" id="observacoes" rows="4" cols="50" placeholder="Digite aqui suas observações ou solicitações especiais"></textarea>
+
+        <input type="submit" value="Enviar">
+    </form>
+</body>
+</html>
